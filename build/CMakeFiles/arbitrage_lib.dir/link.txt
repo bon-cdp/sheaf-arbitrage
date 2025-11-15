@@ -1,0 +1,2 @@
+/usr/bin/ar qc libarbitrage_lib.a CMakeFiles/arbitrage_lib.dir/src/solver.cpp.o
+/usr/bin/ranlib libarbitrage_lib.a

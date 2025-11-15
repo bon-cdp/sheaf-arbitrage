@@ -1,0 +1,57 @@
+Start testing: Nov 15 12:54 EST
+----------------------------------------------------------
+1/2 Testing: SolverTest.FindsBasicArbitrage
+1/2 Test: SolverTest.FindsBasicArbitrage
+Command: "/home/shakil/Documents/arb/build/arb_tests" "--gtest_filter=SolverTest.FindsBasicArbitrage" "--gtest_also_run_disabled_tests"
+Directory: /home/shakil/Documents/arb/build
+"SolverTest.FindsBasicArbitrage" start time: Nov 15 12:54 EST
+Output:
+----------------------------------------------------------
+Running main() from /home/shakil/Documents/arb/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = SolverTest.FindsBasicArbitrage
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SolverTest
+[ RUN      ] SolverTest.FindsBasicArbitrage
+[       OK ] SolverTest.FindsBasicArbitrage (0 ms)
+[----------] 1 test from SolverTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SolverTest.FindsBasicArbitrage" end time: Nov 15 12:54 EST
+"SolverTest.FindsBasicArbitrage" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/2 Testing: SolverTest.HandlesNoArbitrage
+2/2 Test: SolverTest.HandlesNoArbitrage
+Command: "/home/shakil/Documents/arb/build/arb_tests" "--gtest_filter=SolverTest.HandlesNoArbitrage" "--gtest_also_run_disabled_tests"
+Directory: /home/shakil/Documents/arb/build
+"SolverTest.HandlesNoArbitrage" start time: Nov 15 12:54 EST
+Output:
+----------------------------------------------------------
+Running main() from /home/shakil/Documents/arb/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = SolverTest.HandlesNoArbitrage
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SolverTest
+[ RUN      ] SolverTest.HandlesNoArbitrage
+[       OK ] SolverTest.HandlesNoArbitrage (0 ms)
+[----------] 1 test from SolverTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SolverTest.HandlesNoArbitrage" end time: Nov 15 12:54 EST
+"SolverTest.HandlesNoArbitrage" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 15 12:54 EST

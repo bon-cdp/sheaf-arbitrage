@@ -1,0 +1,3 @@
+SolverTest.FindsBasicArbitrage 1 0.00720487
+SolverTest.HandlesNoArbitrage 1 0.00277267
+---

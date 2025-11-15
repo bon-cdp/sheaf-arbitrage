@@ -1,0 +1,5 @@
+if(EXISTS "/home/shakil/Documents/arb/build/arb_tests[1]_tests.cmake")
+  include("/home/shakil/Documents/arb/build/arb_tests[1]_tests.cmake")
+else()
+  add_test(arb_tests_NOT_BUILT arb_tests_NOT_BUILT)
+endif()

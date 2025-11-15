@@ -1,0 +1,5 @@
+add_test([=[SolverTest.FindsBasicArbitrage]=]  /home/shakil/Documents/arb/build/arb_tests [==[--gtest_filter=SolverTest.FindsBasicArbitrage]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[SolverTest.FindsBasicArbitrage]=]  PROPERTIES WORKING_DIRECTORY /home/shakil/Documents/arb/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[SolverTest.HandlesNoArbitrage]=]  /home/shakil/Documents/arb/build/arb_tests [==[--gtest_filter=SolverTest.HandlesNoArbitrage]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[SolverTest.HandlesNoArbitrage]=]  PROPERTIES WORKING_DIRECTORY /home/shakil/Documents/arb/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set(  arb_tests_TESTS SolverTest.FindsBasicArbitrage SolverTest.HandlesNoArbitrage)

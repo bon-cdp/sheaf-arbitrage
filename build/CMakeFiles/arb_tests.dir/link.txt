@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/arb_tests.dir/tests/solver_tests.cpp.o -o arb_tests  libarbitrage_lib.a lib/libgtest_main.a lib/libgtest.a 
